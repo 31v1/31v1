@@ -39,9 +39,11 @@ Computer Engineering student at UNED (Costa Rica) focused on software developmen
 ---
 
 ## 🚀 Projects 
-This GitHub contains academic software projects developed duringduring my Computer Engineering studies at UNED (Costa Rica). The focus is on applying object-oriented programming, database design, and software engineering fundamentals.
+This GitHub contains academic software projects developed during my Computer Engineering studies at UNED (Costa Rica). The focus is on applying object-oriented programming, database design, and software engineering fundamentals.
   
   Examples:
+   - [Distribuidora-Gourmet]()
+  C# inventory, production and sales system built in two stages: (1) Windows Forms desktop app with OOP, exception handling and in-memory arrays; (2) client/server architecture with a multithreaded TCP server, ADO.NET + SQL Server, and a real-time event log.
    - [Student Management System – Binary Search Tree](https://github.com/31v1/Student-Registration-System)
   Java Swing desktop app that manages student records with a recursive binary search tree built from scratch. Includes custom deletion rules, traversals, and graphical tree visualization.
    - [Hospital Management System](https://github.com/31v1/Hospital-Management-System)
