@@ -20,6 +20,7 @@ Computer Engineering student at UNED (Costa Rica) focused on software developmen
  
 ## 📜 Courses & Certificates
 - Azure Fundamentals – INA (2026)
+- Power BI – UCR (2026)
 - Semiconductor Packaging Pathway (Beginner) – Arizona State University (2026)
  
 ---
@@ -40,7 +41,7 @@ Computer Engineering student at UNED (Costa Rica) focused on software developmen
 ## 🌱 Currently learning
 - Data Structures and Algorithms
 - Cybersecurity Fundamentals
-- Power BI
+
 ---
 
 ## 🚀 Projects 
