@@ -1,41 +1,46 @@
 # 👋 Hi, I'm Elvia (31v1)
-
-Computer Engineering student at UNED (Costa Rica) focused on software development, object-oriented programming, and database systems. Currently building academic and personal projects in Java while expanding knowledge of data structures and software engineering fundamentals.
-
+ 
+Computer Engineering student at UNED (Costa Rica) focused on software development, object-oriented programming, and database systems. Currently building academic and personal projects in Java and C# while expanding knowledge of data structures, client/server applications, and software engineering fundamentals.
+ 
 ---
-
+ 
 ## 🎓 Academic Background (UNED)
-
-- **Bachelor's in Computer Engineering** (In progress – expected graduation 2028)
+- **Diploma in Computer Science** (Diplomado en Informática) – in progress, expected 2028
+  - Continuing to the **Bachelor's in Computer Engineering**
 - Relevant coursework:
-  - Programming: Introduction to Programming, Intermediate Programming, Advanced Programming (in progress)
+  - Programming: Introduction to Programming, Intermediate Programming, Advanced Programming with C# (in progress)
   - Data Structures: Data Structures
-  - Logic: Algorithmic Logic, Logic for Computing.
-  - Mathematics: Math for Computing I & II, Statistics I.
-  - Computer Architecture: Computer Organization.
+  - Logic: Algorithmic Logic, Logic for Computing
+  - Mathematics: Math for Computing I & II, Statistics I
+  - Computer Architecture: Computer Organization
   - Operating Systems: Operating Systems (in progress)
   - Databases: Database Fundamentals
+ 
 ---
-
+ 
+## 📜 Courses & Certificates
+- Azure Fundamentals – INA (2026)
+- Semiconductor Packaging Pathway (Beginner) – Arizona State University (2026)
+ 
+---
+ 
 ## 💻 Technical Skills
-
+ 
 | Category | Technologies |
 |----------|--------------|
-| Languages | Java, C++, C#, SQL |
+| Languages | Java, C#, C++, SQL |
 | Java | OOP, Swing GUI, File I/O, Validation |
+| C# | OOP, Windows Forms, exception handling, ADO.NET, TCP client/server, multithreading |
 | C++ | Object-oriented programming, data structures (academic) |
-| Databases | MySQL, SQL (queries, schema design) |
-| Tools | Microsoft 365 | Windows | Git | GitHub
-
+| Databases | MySQL, SQL Server, SQL (queries, schema design) |
+| Tools | Visual Studio, NetBeans, SQL Server Management Studio, Git & GitHub, Microsoft 365 |
+ 
 ---
-
+ 
 ## 🌱 Currently learning
-
 - Data Structures and Algorithms
-- Azure Fundamentals
-- Cybersecurity Fundamentals 
-- Power BI 
-
+- Cybersecurity Fundamentals
+- Power BI
 ---
 
 ## 🚀 Projects 
