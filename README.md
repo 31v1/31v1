@@ -5,7 +5,7 @@ Computer Engineering student at UNED (Costa Rica) focused on software developmen
 ---
  
 ## 🎓 Academic Background (UNED)
-- **Diploma in Computer Science** (Diplomado en Informática) – in progress, expected 2028
+- **Diploma in Computer Science** (Diplomado en Informática) – in progress, expected 2027
   - Continuing to the **Bachelor's in Computer Engineering**
 - Relevant coursework:
   - Programming: Introduction to Programming, Intermediate Programming, Advanced Programming with C# (in progress)
