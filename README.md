@@ -34,7 +34,7 @@ Computer Engineering student at UNED (Costa Rica) focused on software developmen
 | C# | OOP, Windows Forms, exception handling, ADO.NET, TCP client/server, multithreading |
 | C++ | Object-oriented programming, data structures (academic) |
 | Databases | MySQL, SQL Server, SQL (queries, schema design) |
-| Tools | Visual Studio, NetBeans, SQL Server Management Studio, Git & GitHub, Microsoft 365 |
+| Tools | Visual Studio, NetBeans, SQL Server Management Studio, Power BI Desktop, DAX, Microsoft 365 |
  
 ---
  
