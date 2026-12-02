@@ -32,7 +32,7 @@ Computer Engineering student at UNED (Costa Rica) focused on software developmen
 | Languages | Java, C#, C++, SQL |
 | Java | OOP, Swing GUI, File I/O, Validation, data structures from scratch (linked lists, stacks, queues, binary search trees), recursion |
 | C# | OOP, Windows Forms, exception handling, ADO.NET, TCP client/server, multithreading |
-| C++ | Object-oriented programming, data structures (academic) |
+| C++ | OOP, file I/O, input validation (academic) |
 | Databases | MySQL, SQL Server, SQL (queries, schema design) |
 | Data & BI | Power BI Desktop, DAX |
 | Tools | Visual Studio, NetBeans, SQL Server Management Studio, Git, GitHub, Microsoft 365 |
